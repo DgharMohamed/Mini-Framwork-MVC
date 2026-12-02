@@ -308,7 +308,7 @@ style: |
 
 ## L'architecture du mini-framework
 
-**Étudiante :** Ranya Amzghar<br>
+**Étudiante :** Dghar Mohamed<br>
 **Encadrant :** Es-sarraj Fouad
 
 <!--
