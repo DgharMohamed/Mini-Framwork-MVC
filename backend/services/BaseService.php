@@ -1,11 +1,18 @@
-<?php 
-    abstract class BaseService
+<?php
+
+abstract class BaseService
+{
+    protected function requireNotEmpty(string $value, string $message): void
     {
-        protected function validateNomLength(string $nom): void {
-            if (mb_strlen($nom) < 4) {
-                throw new \InvalidArgumentException("Le nom de domaine doit contenir plus de 4 caractères");
-            }
+        if (trim($value) === '') {
+            throw new InvalidArgumentException($message);
         }
     }
 
-?>
+    protected function minLength(string $value, int $min, string $message): void
+    {
+        if (mb_strlen(trim($value)) < $min) {
+            throw new InvalidArgumentException($message);
+        }
+    }
+}
